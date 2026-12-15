@@ -1,6 +1,8 @@
 # When the Mountain Calls — The ASCII Roguelike
 
-![make.fun bounty](https://img.shields.io/badge/make.fun-When%20the%20Mountain%20Calls-gold)
+[![make.fun bounty](https://make.fun/badge/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890.svg)](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
+![rank](https://make.fun/badge/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890/arayautis/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890/rank.svg)
+![reward](https://make.fun/badge/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890/arayautis/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890/reward.svg)
 ![regions](https://img.shields.io/badge/regions-9%20connected-green)
 ![license](https://img.shields.io/badge/license-MIT-blue)
 
